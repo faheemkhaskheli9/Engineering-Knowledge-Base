@@ -1,3 +1,15 @@
 # Robotics
 
-Coverage not yet developed. Robotics source was empty and renamed to Social-Sciences-Knowledge-Base. Do not treat this placeholder as technical or scientific evidence.
+Draft educational references; not independently reviewed.
+
+- [Topic index](INDEX.md)
+- [Agent guide](AGENTS.md)
+- [Sources](SOURCES.md)
+
+From this directory, run:
+
+```sh
+cd simulations/planar-arm-kinematics
+python simulation.py
+python -m unittest -v
+```

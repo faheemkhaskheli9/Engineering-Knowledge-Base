@@ -4,7 +4,7 @@ A consolidated knowledge base for humans and AI agents.
 
 ## Domains
 
-- [robotics](robotics/README.md): planned; Robotics source was empty and renamed to Social-Sciences-Knowledge-Base.
+- [robotics](robotics/README.md): draft; planar robot-arm kinematics and inverse-kinematics model.
 - [electrical-engineering](electrical-engineering/README.md): draft; initial RC transient topic and model.
 - [mechanical-engineering](mechanical-engineering/README.md): planned; Planned domain.
 - [civil-engineering](civil-engineering/README.md): planned; Planned domain.
