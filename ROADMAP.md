@@ -9,5 +9,6 @@
 - [ ] Expand robotics with constraints and feedback stability.
 - [x] Start mechanical engineering with linear elasticity.
 - [x] Start civil engineering with beam reactions, chemical engineering with inert mass balance, and energy systems with solar/wind conversion.
-- [ ] Expand mechanical engineering with beam deformation and dynamics; extend civil, chemical and energy systems; start aerospace.
+- [x] Start aerospace with ideal aerodynamic forces and add series RLC impedance.
+- [ ] Expand mechanical engineering with beam deformation and dynamics; extend civil, chemical and energy systems.
 - [ ] Independently review draft models and sources.
