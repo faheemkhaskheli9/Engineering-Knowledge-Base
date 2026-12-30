@@ -4,5 +4,7 @@
 - [x] Start electrical engineering with RC transients and tests.
 - [ ] Add circuit fundamentals, signals and control systems.
 - [x] Start robotics with planar forward and inverse kinematics.
-- [ ] Add robotics feedback control and PID, then mechanical and energy systems.
+- [x] Add PID response and planar differential kinematics.
+- [ ] Expand robotics with constraints, feedback stability and trajectory planning.
+- [ ] Start mechanical and energy systems.
 - [ ] Independently review draft models and sources.
