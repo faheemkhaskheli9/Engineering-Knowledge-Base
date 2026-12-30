@@ -10,13 +10,13 @@ Related: [Physics and Chemistry Knowledge Base](https://github.com/faheemkhaskhe
 
 ## Domains
 
-- [robotics](robotics/README.md): draft; kinematics, feedback and trajectory time scaling.
-- [electrical-engineering](electrical-engineering/README.md): draft; RC transients and series RLC frequency response.
+- [robotics](robotics/README.md): draft; kinematics, feedback, trajectory scaling and bounded position feedback.
+- [electrical-engineering](electrical-engineering/README.md): draft; RC transients, RLC response and low-pass filtering.
 - [mechanical-engineering](mechanical-engineering/README.md): draft; linear elasticity, beam deflection and damped dynamics.
-- [civil-engineering](civil-engineering/README.md): draft; ideal beam equilibrium.
-- [chemical-engineering](chemical-engineering/README.md): draft; inert tracer mass balance.
+- [civil-engineering](civil-engineering/README.md): draft; ideal beam and triangular truss equilibrium.
+- [chemical-engineering](chemical-engineering/README.md): draft; inert tracer mass balance and two-compartment response.
 - [aerospace-engineering](aerospace-engineering/README.md): draft; ideal lift and drag coefficient scaling.
-- [energy-systems](energy-systems/README.md): draft; solar and wind power conversion.
+- [energy-systems](energy-systems/README.md): draft; solar and wind power conversion and storage accounting.
 
 Start with each domain's index, agent guide and sources. Run tools from its own directory. See [migration record](migration.json) for historical provenance. All listed domains have starter content.
 

@@ -1,2 +1,3 @@
 # Source registry
 - [University of Toronto differential equations lecture, Ch. 8](https://www.math.utoronto.ca/burbulla/lecturenotes187/Chapter8.pdf#page=31) — Ideal well-mixed inert tracer mass balance; checked 2026-12-30.
+- [Engineering LibreTexts — unsteady-state operations mass balance](https://eng.libretexts.org/Bookshelves/Chemical_Engineering/Foundations_of_Chemical_and_Biological_Engineering_I_%28Verret_Qiao_Barghout%29/05%3A_Unsteady-state_Operations_and_Process_Control/5.05%3A_Unsteady-state_Operations_and_Process_Control_Review) — Two-compartment inert tracer response; checked 2026-12-30; independent review pending.
