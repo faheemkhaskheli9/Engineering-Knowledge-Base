@@ -2,6 +2,12 @@
 
 A consolidated knowledge base for humans and AI agents.
 
+## Engineering education and computational simulations
+
+Explore draft educational references on robotics, forward and inverse kinematics, electrical engineering, RC circuit transients, mechanical engineering, elasticity and stress–strain relationships. The repository includes initial computational models alongside source references; civil, chemical and aerospace engineering and energy systems remain planned.
+
+Related: [Physics and Chemistry Knowledge Base](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base) and [Computer Science Knowledge Base](https://github.com/faheemkhaskheli9/Computer-Science-Knowledge-Base).
+
 ## Domains
 
 - [robotics](robotics/README.md): draft; planar robot-arm kinematics and inverse-kinematics model.
