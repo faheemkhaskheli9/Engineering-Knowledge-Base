@@ -4,7 +4,7 @@
 
 - [robotics](robotics/README.md): draft; planar robot-arm kinematics and inverse-kinematics model.
 - [electrical-engineering](electrical-engineering/README.md): draft; initial RC transient topic and model.
-- [mechanical-engineering](mechanical-engineering/README.md): planned; Planned domain.
+- [mechanical-engineering](mechanical-engineering/README.md): draft; linear elasticity and axial stress/strain.
 - [civil-engineering](civil-engineering/README.md): planned; Planned domain.
 - [chemical-engineering](chemical-engineering/README.md): planned; Planned domain.
 - [aerospace-engineering](aerospace-engineering/README.md): planned; Planned domain.
