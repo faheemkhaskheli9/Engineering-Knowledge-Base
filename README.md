@@ -19,3 +19,7 @@ Related: [Physics and Chemistry Knowledge Base](https://github.com/faheemkhaskhe
 - [energy-systems](energy-systems/README.md): draft; solar and wind power conversion.
 
 Start with each domain's index, agent guide and sources. Run tools from its own directory. See [migration record](migration.json) for historical provenance. Remaining planned domains are not populated.
+
+## Validation
+
+Run `python check_simulations.py` from the repository root to run each model's tests independently and check its CSV output. No dependencies beyond Python 3.10+.
