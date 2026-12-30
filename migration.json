@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "domains": [
+    {
+      "domain": "robotics",
+      "status": "planned",
+      "note": "Robotics source was empty and renamed to Social-Sciences-Knowledge-Base."
+    },
+    {
+      "domain": "electrical-engineering",
+      "status": "planned",
+      "note": "Electrical Engineering source has no commits."
+    },
+    {
+      "domain": "mechanical-engineering",
+      "status": "planned",
+      "note": "Planned domain."
+    },
+    {
+      "domain": "civil-engineering",
+      "status": "planned",
+      "note": "Planned domain."
+    },
+    {
+      "domain": "chemical-engineering",
+      "status": "planned",
+      "note": "Planned domain."
+    },
+    {
+      "domain": "aerospace-engineering",
+      "status": "planned",
+      "note": "Planned domain."
+    },
+    {
+      "domain": "energy-systems",
+      "status": "planned",
+      "note": "Planned domain."
+    }
+  ]
+}
